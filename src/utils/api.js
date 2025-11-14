@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  // baseURL: "http://localhost:5000/api",
+  baseURL: "https://dsa-sheet-backend-o66a.onrender.com/api",
 });
 
 // attach token automatically if you use auth later
